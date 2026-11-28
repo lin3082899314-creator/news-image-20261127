@@ -9,6 +9,8 @@ One-page newspaper image summing up 27 November 2026's world news:
 
 Bounty: "Sum up 27 November's world news in one image" (news-image-20261127).
 
+Submitted to make.fun — submission 01a21fdc-0bed-7228-8173-ae265c1e11a9 (round 1, all validity checks passed, 98.4% own work; grading under way, result due 2026-12-13).
+
 ## Run it
 
 ```sh
